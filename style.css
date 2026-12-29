@@ -26,6 +26,7 @@ a { color: inherit; text-underline-offset: .2em; }
   padding-left: var(--edge);
   background: repeating-conic-gradient(from 4deg at 74% 78%, var(--leaf) 0 9deg, var(--leaf-light) 9deg 18deg);
 }
+.hero-text .button { margin-right: 1.4rem; }
 .hero-text { padding: 3rem 0; position: relative; z-index: 1; }
 h1 { font-size: clamp(3.6rem, 9.3vw, 9.4rem); line-height: .86; letter-spacing: -.01em; }
 .lead { font-size: clamp(1.15rem, 1.6vw, 1.4rem); margin: 1.6rem 0 2rem; max-width: 34ch; }
@@ -42,6 +43,13 @@ h1 { font-size: clamp(3.6rem, 9.3vw, 9.4rem); line-height: .86; letter-spacing: 
 .button.waiting { background: #cfd6d6; }
 .button:focus-visible { outline-color: var(--belly); }
 .status { margin-top: 1.1rem; font-size: 1rem; }
+
+.watch { display: inline-block; margin: 1.2rem 0 0; font-weight: 600; font-size: 1.15rem; }
+
+/* the trailer */
+.trailer { padding: clamp(3.5rem, 7vw, 6rem) var(--edge) 0; }
+.trailer h2, .trailer video { width: min(100%, 72rem, 140svh); margin-inline: auto; }
+.trailer video { display: block; height: auto; aspect-ratio: 16 / 9; margin-top: clamp(1.4rem, 3vw, 2.2rem); background: var(--mask); border: .6rem solid var(--mask); border-radius: .9rem; }
 
 /* maps: looking out of the striped tunnels */
 .maps { padding: clamp(4rem, 9vw, 8rem) var(--edge); }
