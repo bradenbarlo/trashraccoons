@@ -23,3 +23,25 @@
     say("Opens the download page on GitHub.");
   }
 })();
+
+// All downloads so far: GitHub counts them for every version, and this adds them up.
+// Keep the old releases on GitHub: deleting one takes its downloads out of the total.
+(async () => {
+  const line = document.querySelector("[data-count]");
+  try {
+    let total = 0;
+    for (let page = 1; ; page++) {
+      const answer = await fetch(`https://api.github.com/repos/bradenbarlo/trashraccoons/releases?per_page=100&page=${page}`);
+      if (!answer.ok) return;
+      const releases = await answer.json();
+      for (const release of releases)
+        for (const file of release.assets)
+          if (file.name.toLowerCase().endsWith(".apk")) total += file.download_count;
+      if (releases.length < 100) break;
+    }
+    if (!total) return;
+    line.querySelector("strong").textContent = total.toLocaleString("en");
+    line.querySelector("span").textContent = total === 1 ? "download so far" : "downloads so far";
+    line.hidden = false;
+  } catch { /* no answer from GitHub: the counter stays hidden */ }
+})();

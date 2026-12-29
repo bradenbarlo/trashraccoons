@@ -46,6 +46,10 @@ h1 { font-size: clamp(3.6rem, 9.3vw, 9.4rem); line-height: .86; letter-spacing: 
 
 .watch { display: inline-block; margin: 1.2rem 0 0; font-weight: 600; font-size: 1.15rem; }
 
+.count { margin-top: 1.5rem; font-size: 1.15rem; display: flex; align-items: baseline; gap: .5rem; }
+.count[hidden] { display: none; }
+.count strong { font: 400 2.6rem/1 var(--display); color: var(--stripe); }
+
 /* the trailer */
 .trailer { padding: clamp(3.5rem, 7vw, 6rem) var(--edge) 0; }
 .trailer h2, .trailer video { width: min(100%, 72rem, 140svh); margin-inline: auto; }
