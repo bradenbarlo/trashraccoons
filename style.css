@@ -108,3 +108,17 @@ footer { padding: 3rem var(--edge) 3.5rem; font-size: 1rem; display: grid; gap: 
   .tunnels p { font-size: 1rem; line-height: 1.4; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* the privacy policy: a page to read, so it's calm */
+.policy { background: var(--belly); color: var(--mask); }
+.policy-top { background: var(--leaf); color: var(--belly); padding: 2rem max(var(--edge), 50vw - 22rem) 3rem; display: grid; gap: 1.2rem; }
+.policy-top h1 { font-size: clamp(2.8rem, 8vw, 5rem); line-height: .95; }
+.policy-text { padding: 3rem max(var(--edge), 50vw - 22rem) 6rem; }
+.policy-text p, .policy-text li { max-width: 68ch; }
+.policy-text p + p { margin-top: .7rem; }
+.policy-text .policy-lead { font-size: 1.3rem; }
+.policy-text h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--leaf); margin: 3.4rem 0 1rem; }
+.policy-text h3 { font-size: 1.4rem; margin: 2.2rem 0 .6rem; }
+.policy-text ul, .policy-text ol { margin: 1.4rem 0; padding-left: 1.4em; }
+.policy-text li { margin-bottom: .6rem; }
+.policy-text :focus-visible { outline-color: var(--leaf); }
