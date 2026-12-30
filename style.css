@@ -101,11 +101,11 @@ footer { padding: 3rem var(--edge) 3.5rem; font-size: 1rem; display: grid; gap: 
 @media (max-width: 62rem) {
   .tunnels { --row: 3; }
   .photos, .games dl { grid-template-columns: repeat(2, 1fr); }
-  .install { grid-template-columns: 1fr; }
+  .install { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
   .note { grid-column: 1; }
 }
 @media (max-width: 46rem) {
-  .hero { grid-template-columns: 1fr; min-height: 0; background-position: 0 0; }
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; background-position: 0 0; }
   .hero-text { padding: 2.5rem var(--edge) 0 0; }
   h1 { font-size: clamp(3.4rem, 19vw, 6rem); }
   .hero-raccoon { width: min(100vw, 34rem); margin-top: 1.5rem; }
