@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trash Raccoons: a free VR game for Quest</title>
-<meta name="description" content="Be a raccoon in VR. Climb, swing, dive into trash cans and play with your friends. Free for Quest headsets.">
-<meta name="theme-color" content="#1b7a50">
+<title>Trash Raccoons: a free VR horror game for Quest</title>
+<meta name="description" content="It escaped. Be a raccoon in VR, locked in a warehouse with something rotten. Play with your friends. Free for Quest headsets.">
+<meta name="theme-color" content="#0d110d">
 <meta property="og:title" content="Trash Raccoons">
-<meta property="og:description" content="Be a raccoon in VR. Free for Quest headsets.">
+<meta property="og:description" content="It escaped, and you’re locked in with it. Free for Quest headsets.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bradenbarlo.github.io/trashraccoons/">
 <meta property="og:image" content="https://bradenbarlo.github.io/trashraccoons/img/share.jpg">
@@ -22,18 +22,82 @@
 <header class="hero">
   <div class="hero-text">
     <h1>Trash Raccoons</h1>
-    <p class="lead">A free VR game where you’re a raccoon. Run on your paws, climb everything, dive into trash cans and make a mess with up to nine friends.</p>
+    <p class="lead">It escaped. Now you’re a raccoon locked in a warehouse with it. Climb, hide and stay quiet with up to nine friends. Free on Quest.</p>
     <a class="button" data-download href="#install">Download for Quest</a>
-    <a class="watch" href="#trailer">Watch the trailer</a>
+    <a class="watch" href="#trailer">See the game before it escaped</a>
     <p class="status" data-status aria-live="polite">Checking for the newest version…</p>
     <p class="count" data-count hidden><strong></strong> <span></span></p>
   </div>
-  <img class="hero-raccoon" src="img/raccoon.webp" width="959" height="887" alt="A grey raccoon leaning out of an open metal trash can">
+  <img class="hero-monster" src="img/escaped.webp" width="1920" height="1200" alt="A huge rotten raccoon with one red eye and one white eye, crawling between tall warehouse shelves">
 </header>
 
 <main>
+  <section class="board" aria-labelledby="new-title">
+    <h2 id="new-title">New in Beta 0.3.8: it escaped</h2>
+    <p>The thing from the Lab got out. It’s in the warehouse now, and so are you. If you have Beta 0.2.5 or newer, install this one right over it.</p>
+    <div class="photos">
+      <figure class="big"><img src="img/w-chase.webp" width="960" height="672" loading="lazy" alt="A grey raccoon running at you with the rotten raccoon right behind it"><figcaption>Don’t look back</figcaption></figure>
+      <figure><img src="img/w-grab.webp" width="960" height="672" loading="lazy" alt="The rotten raccoon holding a yellow raccoon up by the head"><figcaption>This is what happens when it catches you</figcaption></figure>
+      <figure><img src="img/w-computer.webp" width="960" height="672" loading="lazy" alt="An old beige computer with a keyboard on a wooden desk"><figcaption>Set everything up on the old computer</figcaption></figure>
+      <figure><img src="img/w-mirror.webp" width="960" height="672" loading="lazy" alt="Two raccoons looking at themselves in a big mirror"><figcaption>Check your outfit in the mirror</figcaption></figure>
+      <figure><img src="img/w-wardrobe.webp" width="960" height="672" loading="lazy" alt="An open wooden wardrobe with a hat, glasses, gloves and wings on its shelves"><figcaption>Keep your cosmetics in the wardrobe</figcaption></figure>
+    </div>
+    <ul class="news">
+      <li>The whole game now happens in one dark warehouse, full of tall shelves to climb.</li>
+      <li>The rotten raccoon walks the halls. It sees you in the dark, and it hears you when you go fast.</li>
+      <li>Watch the lamps. When they flicker, it’s close.</li>
+      <li>Play Be the Monster in the warehouse and hunt your friends yourself.</li>
+      <li>The shop has all 390 cosmetics on real shelves. Touch one to try it on.</li>
+      <li>There’s a mirror, and a wardrobe with everything you own.</li>
+      <li>The phone is gone. Pick your room, name, color and settings on a computer with a real keyboard.</li>
+      <li>“Vine Street Swing” is still playing somewhere.</li>
+      <li>The old maps, weapons and cars aren’t in this version. Your scraps and cosmetics are still yours.</li>
+    </ul>
+  </section>
+
+  <section class="rooms" aria-labelledby="rooms-title">
+    <h2 id="rooms-title">Know your way around before it does</h2>
+    <ul>
+      <li><div class="door"><img src="img/w-break.webp" width="960" height="672" loading="lazy" alt="A room with a checkered floor, a couch and one lamp"></div><h3>Break Room</h3><p>You wake up here. Don’t stay too long.</p></li>
+      <li><div class="door"><img src="img/w-aisles.webp" width="960" height="672" loading="lazy" alt="A long dark hall between tall shelves full of boxes"></div><h3>The Aisles</h3><p>Climb the shelves and watch the floor.</p></li>
+      <li><div class="door"><img src="img/w-dock.webp" width="960" height="672" loading="lazy" alt="The rotten raccoon waiting inside an open truck at a loading door"></div><h3>Loading Dock</h3><p>One of the trucks isn’t empty.</p></li>
+      <li><div class="door"><img src="img/w-cold.webp" width="960" height="672" loading="lazy" alt="The rotten raccoon next to a hanging white bag in a tiled room"></div><h3>Cold Store</h3><p>Something is hanging from the ceiling.</p></li>
+      <li><div class="door"><img src="img/w-power.webp" width="960" height="672" loading="lazy" alt="The rotten raccoon between two big machines in red light"></div><h3>Power Room</h3><p>The only light in here is red.</p></li>
+      <li><div class="door"><img src="img/w-shop.webp" width="960" height="672" loading="lazy" alt="A raccoon looking at shelves full of hats and glasses"></div><h3>The Shop</h3><p>It can’t follow you in here. Buy a hat.</p></li>
+    </ul>
+  </section>
+
+  <section class="games" aria-labelledby="games-title">
+    <h2 id="games-title">Five ways to play</h2>
+    <dl>
+      <div><dt>Hang out</dt><dd>No rules. Just you, your friends and the thing in the halls.</dd></div>
+      <div><dt>Be the Monster</dt><dd>One of you is the monster. Everyone else hides.</dd></div>
+      <div><dt>Hide and Stink</dt><dd>Hide while the stinky one counts to 25.</dd></div>
+      <div><dt>Stinky Tag</dt><dd>One raccoon is stinky. Tag someone to pass it on.</dd></div>
+      <div><dt>Stink Spread</dt><dd>Everyone who gets tagged turns stinky too. Stay clean the longest.</dd></div>
+    </dl>
+    <p>Pick one on the computer in the break room before you join.</p>
+  </section>
+
+  <section class="install" id="install" aria-labelledby="install-title">
+    <div>
+      <h2 id="install-title">Get it on your headset</h2>
+      <p>The game isn’t in the Meta store, so you put it on yourself. You can do it all on your Meta Quest.</p>
+      <a class="button" data-download href="#install">Download for Quest</a>
+      <p class="status" data-status>Checking for the newest version…</p>
+    </div>
+    <ol>
+      <li><strong>Visit this site on your Meta Quest.</strong> Open the browser on your headset and go to bradenbarlo.github.io/trashraccoons.</li>
+      <li><strong>Download the APK.</strong> Press Download for Quest and wait until it’s done.</li>
+      <li><strong>Install it from the Files app.</strong> Open Files on your headset, go to Downloads, pick TrashRaccoons.apk and install it.</li>
+      <li><strong>Start the game.</strong> Look for Trash Raccoons in your headset’s app library. It may be under Unknown sources.</li>
+    </ol>
+    <p class="note">Everyone in a room needs the same version. To update, download the new file and install it the same way. If you have Beta 0.2.4 or older, uninstall it from your headset first.</p>
+  </section>
+
   <section class="trailer" id="trailer" aria-labelledby="trailer-title">
-    <h2 id="trailer-title">Watch the trailer</h2>
+    <h2 id="trailer-title">Before it escaped</h2>
+    <p>This is what the game was like up to Beta 0.3.7. None of these maps are in the newest version.</p>
     <video controls playsinline preload="none" width="1280" height="720" poster="img/trailer.jpg" aria-label="Trash Raccoons trailer, 41 seconds, with music">
       <source src="video/trailer.mp4" type="video/mp4">
       <a href="video/trailer.mp4">Watch the trailer</a>
@@ -41,7 +105,7 @@
   </section>
 
   <section class="maps" aria-labelledby="maps-title">
-    <h2 id="maps-title">Crawl through a tunnel, come out somewhere else</h2>
+    <h2 id="maps-title">The old maps</h2>
     <ul class="tunnels">
       <li><div class="tunnel"><img src="img/map-forest.webp" width="560" height="560" loading="lazy" alt="A round treehouse built on a giant stump, with rope bridges"></div><h3>Forest</h3><p>Home. There’s a treehouse, a pond and bouncy mushrooms.</p></li>
       <li><div class="tunnel"><img src="img/map-city.webp" width="560" height="560" loading="lazy" alt="A city street with a 24 hour diner and a red car"></div><h3>City</h3><p>Pizza, basketball and rooftops to run across.</p></li>
@@ -52,13 +116,12 @@
       <li><div class="tunnel"><img src="img/map-sewers.webp" width="560" height="560" loading="lazy" alt="An alligator with yellow eyes swimming in green slime"></div><h3>Sewers</h3><p>Slime slides, rats and one hungry gator.</p></li>
       <li><div class="tunnel"><img src="img/map-moon.webp" width="560" height="560" loading="lazy" alt="A round green alien with one eye standing on the Moon"></div><h3>Moon</h3><p>You weigh almost nothing. The neighbors are friendly.</p></li>
       <li><div class="tunnel"><img src="img/map-sky.webp" width="560" height="560" loading="lazy" alt="A raccoon riding a big blue whale above the clouds"></div><h3>Sky Islands</h3><p>Ride the wind, a whale and a very long rainbow.</p></li>
-      <li><div class="tunnel"><img src="img/map-lab.webp" width="560" height="560" loading="lazy" alt="A rotten raccoon with big teeth and long claws walking through a dark lab"></div><h3>The Lab</h3><p>Something rotten lives down here, and it’s hungry.</p></li>
+      <li><div class="tunnel"><img src="img/map-lab.webp" width="560" height="560" loading="lazy" alt="A rotten raccoon with big teeth and long claws walking through a dark lab"></div><h3>The Lab</h3><p>Something rotten lived down here. The cage is empty now.</p></li>
     </ul>
   </section>
 
-  <section class="board" aria-labelledby="new-title">
-    <h2 id="new-title">New in Beta 0.3.7</h2>
-    <p>If you have Beta 0.2.5 or newer, install this one right over it.</p>
+  <section class="board" aria-labelledby="old-title">
+    <h2 id="old-title">New in Beta 0.3.7</h2>
     <div class="photos">
       <figure class="big"><img src="img/derby.webp" width="800" height="560" loading="lazy" alt="Two raccoons in go-karts bumping into each other next to a tower of crushed cars"><figcaption>Wreck everybody in the demolition derby</figcaption></figure>
       <figure><img src="img/bineats.webp" width="800" height="560" loading="lazy" alt="A raccoon at a red and white stand with pizza boxes, under a sign that says Bin Eats"><figcaption>Deliver pizzas for Bin Eats</figcaption></figure>
@@ -253,45 +316,10 @@
       <figure><img src="img/guns.webp" width="800" height="560" loading="lazy" alt="A market stand in the city with four guns on the wall"><figcaption>Buy something loud in the city</figcaption></figure>
     </div>
   </section>
-
-  <section class="games" aria-labelledby="games-title">
-    <h2 id="games-title">Twelve games to play together</h2>
-    <dl>
-      <div><dt>Stinky Tag</dt><dd>One raccoon is stinky. Tag someone to pass it on.</dd></div>
-      <div><dt>Stink Spread</dt><dd>Everyone who gets tagged turns stinky too. Stay clean the longest.</dd></div>
-      <div><dt>Hot Trash</dt><dd>The trash bag is about to blow. Don’t be the one holding it.</dd></div>
-      <div><dt>Trash Rush</dt><dd>Grab the most trash in three minutes. Golden trash counts for five.</dd></div>
-      <div><dt>Food Fight</dt><dd>Throw rotten tomatoes. The most hits wins.</dd></div>
-      <div><dt>Hide and Stink</dt><dd>Hide while the stinky one counts to 25.</dd></div>
-      <div><dt>Shootout</dt><dd>Every few knockouts you swap to a harder gun. First to eight wins.</dd></div>
-      <div><dt>Prop Hunt</dt><dd>Turn into a piece of junk and stay very still.</dd></div>
-      <div><dt>Slime Flood</dt><dd>Slime is rising over the whole map. Climb, and be the last one dry.</dd></div>
-      <div><dt>King of the Dump</dt><dd>Be the only one in the shining ring to score. Punch everyone else out.</dd></div>
-      <div><dt>Be the Monster</dt><dd>Hide from the monster in the Lab for two and a half minutes. Vote for one monster, two, or Infection.</dd></div>
-      <div><dt>Blade Brawl</dt><dd>Start with a katana. Every win or two, your weapon gets worse.</dd></div>
-    </dl>
-    <p>Or skip the rules and just mess around.</p>
-  </section>
-
-  <section class="install" id="install" aria-labelledby="install-title">
-    <div>
-      <h2 id="install-title">Get it on your headset</h2>
-      <p>The game isn’t in the Meta store, so you put it on yourself. You can do it all on your Meta Quest.</p>
-      <a class="button" data-download href="#install">Download for Quest</a>
-      <p class="status" data-status>Checking for the newest version…</p>
-    </div>
-    <ol>
-      <li><strong>Visit this site on your Meta Quest.</strong> Open the browser on your headset and go to bradenbarlo.github.io/trashraccoons.</li>
-      <li><strong>Download the APK.</strong> Press Download for Quest and wait until it’s done.</li>
-      <li><strong>Install it from the Files app.</strong> Open Files on your headset, go to Downloads, pick TrashRaccoons.apk and install it.</li>
-      <li><strong>Start the game.</strong> Look for Trash Raccoons in your headset’s app library. It may be under Unknown sources.</li>
-    </ol>
-    <p class="note">Everyone in a room needs the same version. To update, download the new file and install it the same way. If you have Beta 0.2.4 or older, uninstall it from your headset first.</p>
-  </section>
 </main>
 
 <footer>
-  <p>The game has voice chat, guns, cartoon blood and a scary map. You can turn blood and fighting off in Settings, under Fights.</p>
+  <p>This is a horror game with a monster, jump scares, cartoon blood and voice chat. You can turn blood and fighting off on the computer, under Gore.</p>
   <p>Trash Raccoons is a fan-made game by <a href="https://github.com/bradenbarlo">bradenbarlo</a>. It isn’t connected to Meta.</p>
   <p><a href="privacy.html">Privacy policy</a></p>
 </footer>
