@@ -3,105 +3,347 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trash Raccoons: a free VR horror game for Quest</title>
-<meta name="description" content="It escaped. Be a raccoon in VR, locked in a warehouse with something rotten. Play with your friends. Free for Quest headsets.">
-<meta name="theme-color" content="#0b0e0b">
+<title>Trash Raccoons: a free VR game for Quest</title>
+<meta name="description" content="Be a raccoon in VR. Climb, swing, dive into trash cans, and find out what lives under the warehouse. Free for Quest headsets.">
+<meta name="theme-color" content="#1b7a50">
 <meta property="og:title" content="Trash Raccoons">
-<meta property="og:description" content="It escaped, and you’re locked in with it. Free for Quest headsets.">
+<meta property="og:description" content="Be a raccoon in VR. Free for Quest headsets.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bradenbarlo.github.io/trashraccoons/">
-<meta property="og:image" content="https://bradenbarlo.github.io/trashraccoons/img/share.jpg">
+<meta property="og:image" content="https://bradenbarlo.github.io/trashraccoons/img/share.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Saira+Stencil+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="hero">
-  <img class="hero-monster" src="img/escaped.webp" width="1920" height="1200" alt="A huge rotten raccoon with one red eye and one white eye, crawling between tall warehouse shelves">
-  <nav class="bar" aria-label="Main">
-    <a class="brand" href="./"><img src="img/icon.png" width="40" height="40" alt="">Trash Raccoons</a>
-    <a href="#building">The warehouse</a>
-    <a href="#install">How to install</a>
-  </nav>
   <div class="hero-text">
-    <h1>It escaped</h1>
-    <p class="lead">Trash Raccoons is a free VR horror game for Quest. You’re a raccoon, the doors are locked, and it’s in here with you.</p>
-    <a class="button" data-download href="#install">Download for Quest</a>
+    <h1>Trash Raccoons</h1>
+    <p class="lead">A free VR game where you’re a raccoon. Run on your paws, climb everything, dive into trash cans and make a mess with up to nine friends.</p>
+    <a class="button" data-download href="#install">Download for Quest</a><br>
+    <a class="watch" href="#trailer">Watch the trailer</a>
+    <a class="watch" href="#horror">See the horror floors</a>
     <p class="status" data-status aria-live="polite">Checking for the newest version…</p>
+    <p class="count" data-count hidden><strong></strong> <span></span></p>
   </div>
+  <img class="hero-raccoon" src="img/raccoon.webp" width="959" height="887" alt="A grey raccoon leaning out of an open metal trash can">
 </header>
 
 <main>
-  <section class="hunt" aria-labelledby="hunt-title">
-    <div class="hunt-photo"><img src="img/w-chase.webp?v=2" width="1400" height="980" loading="lazy" alt="A grey raccoon running at you with the rotten raccoon right behind it"></div>
-    <div class="hunt-text">
-      <h2 id="hunt-title">Don’t run</h2>
-      <p>It hears you when you go fast.</p>
-      <p>It sees you in the dark.</p>
-      <p>When the lamps flicker, it’s already close.</p>
-    </div>
+  <section class="trailer" id="trailer" aria-labelledby="trailer-title">
+    <h2 id="trailer-title">Watch the trailer</h2>
+    <video controls playsinline preload="none" width="1280" height="720" poster="img/trailer.jpg" aria-label="Trash Raccoons trailer, 41 seconds, with music">
+      <source src="video/trailer.mp4" type="video/mp4">
+      <a href="video/trailer.mp4">Watch the trailer</a>
+    </video>
   </section>
 
-  <section class="building" id="building" aria-labelledby="building-title">
-    <h2 id="building-title">Learn the building</h2>
-    <ul>
-      <li class="aisles"><img src="img/w-aisles.webp?v=2" width="1400" height="980" loading="lazy" alt="A long dark hall between tall shelves full of boxes"><div><h3>The aisles</h3><p>Climb the shelves. Watch the floor.</p></div></li>
-      <li class="dock"><img src="img/w-dock.webp?v=2" width="1400" height="980" loading="lazy" alt="The rotten raccoon waiting inside an open truck at a loading door"><div><h3>Loading dock</h3><p>One of the trucks isn’t empty.</p></div></li>
-      <li class="cold"><img src="img/w-cold.webp?v=2" width="1400" height="980" loading="lazy" alt="The rotten raccoon next to a hanging white bag in a tiled room"><div><h3>Cold store</h3><p>Something hangs from the ceiling.</p></div></li>
-      <li class="break"><img src="img/w-break.webp?v=2" width="1400" height="980" loading="lazy" alt="A room with a checkered floor, a couch and one lamp"><div><h3>Break room</h3><p>You wake up here.</p></div></li>
-      <li class="power"><img src="img/w-power.webp?v=2" width="1400" height="980" loading="lazy" alt="The rotten raccoon between two big machines in red light"><div><h3>Power room</h3><p>The only light is red.</p></div></li>
+  <section class="maps" aria-labelledby="maps-title">
+    <h2 id="maps-title">Crawl through a tunnel, come out somewhere else</h2>
+    <ul class="tunnels">
+      <li><div class="tunnel"><img src="img/map-forest.webp" width="560" height="560" loading="lazy" alt="A round treehouse built on a giant stump, with rope bridges"></div><h3>Forest</h3><p>Home. There’s a treehouse, a pond and bouncy mushrooms.</p></li>
+      <li><div class="tunnel"><img src="img/map-city.webp" width="560" height="560" loading="lazy" alt="A city street with a 24 hour diner and a red car"></div><h3>City</h3><p>Pizza, basketball and rooftops to run across.</p></li>
+      <li><div class="tunnel"><img src="img/map-junkyard2.webp" width="560" height="560" loading="lazy" alt="A giant raccoon robot made of shipping containers and old cars, waving"></div><h3>Junkyard</h3><p>A mountain of trash, a crane to ride and a demolition derby.</p></li>
+      <li><div class="tunnel"><img src="img/map-mountain.webp" width="560" height="560" loading="lazy" alt="A big colorful spiral slide in front of an ice wall"></div><h3>Mountain</h3><p>Ten slides, two peaks and giant fans that throw you up there.</p></li>
+      <li><div class="tunnel"><img src="img/map-beach2.webp" width="560" height="560" loading="lazy" alt="A roller coaster with a loop next to a giant purple octopus in the sea"></div><h3>Beach</h3><p>Four coasters, water slides, mini golf and a pirate ship.</p></li>
+      <li><div class="tunnel"><img src="img/map-speedway2.webp" width="560" height="560" loading="lazy" alt="A giant raccoon statue in a trash can, waving a checkered flag next to the track"></div><h3>Speedway</h3><p>Go-karts, an arcade, bowling and a Ferris wheel.</p></li>
+      <li><div class="tunnel"><img src="img/map-sewers.webp" width="560" height="560" loading="lazy" alt="An alligator with yellow eyes swimming in green slime"></div><h3>Sewers</h3><p>Slime slides, rats and one hungry gator.</p></li>
+      <li><div class="tunnel"><img src="img/map-moon.webp" width="560" height="560" loading="lazy" alt="A round green alien with one eye standing on the Moon"></div><h3>Moon</h3><p>You weigh almost nothing. The neighbors are friendly.</p></li>
+      <li><div class="tunnel"><img src="img/map-sky.webp" width="560" height="560" loading="lazy" alt="A raccoon riding a big blue whale above the clouds"></div><h3>Sky Islands</h3><p>Ride the wind, a whale and a very long rainbow.</p></li>
+      <li><div class="tunnel"><img src="img/map-warehouse.webp" width="560" height="560" loading="lazy" alt="A huge rotten raccoon with one red eye and one white eye"></div><h3>The Lab</h3><p>A warehouse, a locked lab and <a href="#horror">11 floors under them</a>.</p></li>
     </ul>
   </section>
 
-  <section class="shop" aria-labelledby="shop-title">
-    <div class="shop-text">
-      <h2 id="shop-title">It can’t follow you into the shop</h2>
-      <p>All 390 cosmetics are on the shelves. Touch one to try it on, then go look in the mirror. Everything you own is in the wardrobe.</p>
+  <section class="horror" id="horror" aria-labelledby="horror-title">
+    <div class="horror-top">
+      <img src="img/escaped.webp" width="1920" height="1200" loading="lazy" alt="A huge rotten raccoon with one red eye and one white eye, crawling between tall warehouse shelves">
+      <div>
+        <h2 id="horror-title">The horror map goes 11 floors down</h2>
+        <p>You start in the warehouse, and you’re not alone in it. Find the keycard to get into the old lab, or take the freight lift down.</p>
+        <p>Every floor has its own monster. Bring three fuses back to the lift to open the next one.</p>
+      </div>
     </div>
-    <div class="shop-big"><img src="img/w-shop.webp?v=2" width="1400" height="980" loading="lazy" alt="A raccoon looking at shelves full of hats and glasses"></div>
-    <div><img src="img/w-mirror.webp?v=2" width="1400" height="980" loading="lazy" alt="Two raccoons looking at themselves in a big mirror"></div>
-    <div><img src="img/w-wardrobe.webp?v=2" width="1400" height="980" loading="lazy" alt="An open wooden wardrobe with a hat, glasses, gloves and wings on its shelves"></div>
+    <ol class="floors">
+      <li value="1"><div class="floor-photo"><img src="img/floor-1-hotel.webp" width="1200" height="840" loading="lazy" alt="Two raccoon girls in white dresses holding hands in a hotel hallway with a red carpet"></div><div class="floor-text"><h3>The Marlow Hotel</h3><p class="lives">The Twins live here.</p><p>One moves when you look at her. The other moves when you don’t.</p></div></li>
+      <li value="2"><div class="floor-photo"><img src="img/floor-2-baths.webp" width="1200" height="840" loading="lazy" alt="A long striped fish monster with sharp teeth and a small lamp on its head in a dark pool"></div><div class="floor-text"><h3>The Sunken Baths</h3><p class="lives">The Gulper lives here.</p><p>It can’t see you, but it hears every splash. Hold still in the water.</p></div></li>
+      <li value="3"><div class="floor-photo"><img src="img/floor-3-playhouse.webp" width="1200" height="840" loading="lazy" alt="A big stitched-up teddy raccoon covering its button eyes in a colorful hallway"></div><div class="floor-text"><h3>Tiny Paws Playhouse</h3><p class="lives">Mr. Buttons lives here.</p><p>Move while the music plays. Freeze when it stops.</p></div></li>
+      <li value="4"><div class="floor-photo"><img src="img/floor-4-hospital.webp" width="1200" height="840" loading="lazy" alt="A tall nurse with a bloody apron and a stitched smile in a dark hospital room"></div><div class="floor-text"><h3>St. Finch Hospital</h3><p class="lives">The Night Nurse lives here.</p><p>Be in a bed when she does her round.</p></div></li>
+      <li value="5"><div class="floor-photo"><img src="img/floor-5-hollow.webp" width="1200" height="840" loading="lazy" alt="A giant spider with a raccoon face climbing down a narrow tunnel"></div><div class="floor-text"><h3>The Hollow</h3><p class="lives">Grandmother Long-Legs lives here.</p><p>Stay near the burning lanterns, and look up sometimes.</p></div></li>
+      <li value="6"><div class="floor-photo"><img src="img/floor-6-studio.webp" width="1200" height="840" loading="lazy" alt="A man in an orange plaid suit with a smiling TV for a head, waving"></div><div class="floor-text"><h3>Channel Nine</h3><p class="lives">The Host lives here.</p><p>Don’t look at him for too long.</p></div></li>
+      <li value="7"><div class="floor-photo"><img src="img/floor-7-station.webp" width="1200" height="840" loading="lazy" alt="A skeleton raccoon in a blue uniform with a lantern on a dark train platform"></div><div class="floor-text"><h3>Last Stop</h3><p class="lives">The Conductor lives here.</p><p>Always have a ticket. Stay off the tracks.</p></div></li>
+      <li value="8"><div class="floor-photo"><img src="img/floor-8-woods.webp" width="1200" height="840" loading="lazy" alt="A very tall monster with antlers and one glowing eye shining a beam through dark woods"></div><div class="floor-text"><h3>The Woods Below</h3><p class="lives">The Tall One lives here.</p><p>When its light finds you, don’t move.</p></div></li>
+      <li value="9"><div class="floor-photo"><img src="img/floor-9-arcade.webp" width="1200" height="840" loading="lazy" alt="A huge raccoon monster made of pixels in a neon arcade hallway"></div><div class="floor-text"><h3>Level Nine</h3><p class="lives">The Glutton lives here.</p><p>Grab a gold token and he runs from you.</p></div></li>
+      <li value="10"><div class="floor-photo"><img src="img/floor-10-boilers.webp" width="1200" height="840" loading="lazy" alt="A burning monster made of coal with a furnace in his belly on a bridge over molten metal"></div><div class="floor-text"><h3>The Boilers</h3><p class="lives">The Stoker lives here.</p><p>He always knows where you are. Turn a red valve when he gets close.</p></div></li>
+      <li value="11"><div class="floor-photo"><img src="img/floor-11-museum.webp" width="1200" height="840" loading="lazy" alt="A marble raccoon statue split open into a mouth full of teeth, running on red legs"></div><div class="floor-text"><h3>The Museum</h3><p class="lives">The Fake lives here.</p><p>It pretends to be an exhibit. The real ones have a brass plaque.</p></div></li>
+    </ol>
+    <p class="horror-end">There’s no floor 12. Not yet.</p>
+  </section>
+
+  <section class="board" aria-labelledby="new-title">
+    <h2 id="new-title">New in Beta 0.3.9</h2>
+    <p>If you have Beta 0.2.5 or newer, install this one right over it.</p>
+    <div class="photos">
+      <figure class="big"><img src="img/lift.webp" width="800" height="560" loading="lazy" alt="A raccoon in a rusty yellow freight lift"><figcaption>Take the freight lift down to 11 horror floors</figcaption></figure>
+      <figure><img src="img/cosmetics.webp" width="800" height="560" loading="lazy" alt="A shop in the city with a big sign that says Cosmetics"><figcaption>Shop for cosmetics right by spawn in the City</figcaption></figure>
+      <figure><img src="img/computer.webp" width="800" height="560" loading="lazy" alt="An old beige computer with a green and black screen and a big keyboard"><figcaption>Use the new computer, with arrow and option keys</figcaption></figure>
+      <figure><img src="img/oldphone.webp" width="800" height="560" loading="lazy" alt="A phone with a green screen and pixel icons"><figcaption>Your phone got a lot older</figcaption></figure>
+      <figure><img src="img/escaped.webp" width="1920" height="1200" loading="lazy" alt="A huge rotten raccoon crawling through a warehouse"><figcaption>Don’t let it catch you in the warehouse</figcaption></figure>
+    </div>
+    <ul class="news">
+      <li>The Forest, the City and all the other maps are back.</li>
+      <li>The warehouse from Beta 0.3.8 is now part of the horror map, where Site 09 used to be.</li>
+      <li>Find the keycard in the warehouse to open the door to the old lab. That door stays locked in Be the Monster.</li>
+      <li>Explore 11 new floors under the warehouse, each with its own monster.</li>
+      <li>Tap your forehead to turn on your head torch.</li>
+      <li>The cosmetics shop has everything you can wear, plus a mirror and a wardrobe.</li>
+      <li>Every computer is the new one. The three option keys do something different on each page.</li>
+      <li>The Maps app shows a floor plan of the floor you’re on.</li>
+      <li>Flappy Bag and the personalization app are gone.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.8</h2>
+    <ul class="news">
+      <li>It escaped. For one version, the whole game was a dark warehouse with the monster in it.</li>
+      <li>The lamps flicker when it’s close.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.7</h2>
+    <div class="photos">
+      <figure class="big"><img src="img/derby.webp" width="800" height="560" loading="lazy" alt="Two raccoons in go-karts bumping into each other next to a tower of crushed cars"><figcaption>Wreck everybody in the demolition derby</figcaption></figure>
+      <figure><img src="img/bineats.webp" width="800" height="560" loading="lazy" alt="A raccoon at a red and white stand with pizza boxes, under a sign that says Bin Eats"><figcaption>Deliver pizzas for Bin Eats</figcaption></figure>
+      <figure><img src="img/trashball.webp" width="800" height="560" loading="lazy" alt="A small soccer field with goals, seen from above"><figcaption>Play Trash Ball at the Speedway</figcaption></figure>
+      <figure><img src="img/supplies.webp" width="800" height="560" loading="lazy" alt="A raccoon reaching into an open wooden crate in the forest"><figcaption>Open a supply drop</figcaption></figure>
+      <figure><img src="img/copycat.webp" width="800" height="560" loading="lazy" alt="Four colorful mushrooms on a tree stump, under a sign that says Your turn"><figcaption>Remember the tune on the Copycat Mushrooms</figcaption></figure>
+    </div>
+    <ul class="news">
+      <li>The Junkyard is all new, with a trash mountain, a container maze, a crashed plane, slides, ziplines and a crane you can ride. The Dumpster King still lives there.</li>
+      <li>Get in a kart for the demolition derby. The last one still running wins.</li>
+      <li>Pick up three pizzas in the City and deliver them before they get cold.</li>
+      <li>Play Trash Ball, soccer with a ball of trash. The first team to 5 goals wins.</li>
+      <li>Slap the Copycat Mushrooms in the Forest in the right order. The tune gets longer every time.</li>
+      <li>Watch for the plane: every 5 minutes it drops a crate with health and maybe a weapon.</li>
+      <li>Get 13 new weapons, like a bubble blaster, a guitar and a rubber chicken.</li>
+      <li>Try on 41 new cosmetics, like a taco hat and a jukebox for your back.</li>
+      <li>Find four new pets: a junk rat, a tin bot, a hermit crab and a baby yeti.</li>
+      <li>Eat 6 new foods, like tacos and popcorn, and put 10 new things in your den, like a trampoline and a drum kit.</li>
+      <li>Your phone has a soundboard and a new game, Flappy Bag.</li>
+      <li>Blades don’t cut you anymore right when you pick them up.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.6</h2>
+    <ul class="news">
+      <li>The Beach is all new, with four coasters, a Ferris wheel and a drop tower.</li>
+      <li>The coasters really turn you upside down. If that makes you feel sick, turn it off in your phone’s settings.</li>
+      <li>Play Pirate Putt, 18 holes of mini golf on an island of its own.</li>
+      <li>Slide down the volcano, or ride a log through Lava Falls.</li>
+      <li>See how hard you can hit in the strength game on the pier.</li>
+      <li>The Speedway is all new, with a much longer track, a big jump, a tunnel and a shortcut.</li>
+      <li>Race against up to 7 others. Raccoon drivers fill the empty karts.</li>
+      <li>Pick up soda to go faster, and use banana peels and tomatoes to slow the others down.</li>
+      <li>The Mountain is all new too, with 10 slides and a second peak to launch yourself up to.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.5</h2>
+    <ul class="news">
+      <li>Put down blocks, wedges and spheres in the Sandbox. There’s no limit on blocks and props anymore.</li>
+      <li>Move, scale and rotate things with handles, in steps or smoothly.</li>
+      <li>Paint anything you build with a color wheel.</li>
+      <li>Duplicate things, and undo or redo what you did.</li>
+      <li>Hosts can save as many builds as they want, and load them again for the whole room.</li>
+      <li>Hosts decide who can build, and who can change everybody’s things.</li>
+      <li>Listen to two new songs, Vine Street Swing and its Jungle Version. You can hear the music in every map.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.4</h2>
+    <ul class="news">
+      <li>Most townspeople fight back when you punch them. Hold a paw in front of your face to block.</li>
+      <li>Blades cut wherever they hit, like halfway down a forearm or straight down the middle. They can cut you too.</li>
+      <li>The flamethrower sets townspeople, cops and players on fire. Spray a ring on the ground to trap someone.</li>
+      <li>Pour gasoline, light it and watch the fire follow it. The gas can and lighter are free in the Item Spawner.</li>
+      <li>Become the monster in the Sandbox and go after your own raccoons.</li>
+      <li>Grabbing people in Be the Monster is easier.</li>
+      <li>Change your settings right on your phone.</li>
+      <li>Press the menu button on your left controller to bring the phone up in front of you.</li>
+      <li>Cops have to pull you out of your car before they can cuff you.</li>
+      <li>Pointing the grappling hook at people doesn’t rob them anymore.</li>
+      <li>The city’s ziplines stay clear of buildings.</li>
+      <li>Bodies and loose limbs don’t turn purple anymore.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.3</h2>
+    <ul class="news">
+      <li>The monster is completely new, with a jaw that moves, a beating heart and legs that walk.</li>
+      <li>Vote before every round of Be the Monster: 1 monster, 2 monsters or Infection. The last two need 3 players.</li>
+      <li>In Infection, everyone the monster kills turns into a monster too.</li>
+      <li>Between rounds everyone waits together in the Lab’s lobby, and nothing can get you there.</li>
+      <li>The Lab’s own monster can’t come into the lobby, and it stays away when you play Be the Monster.</li>
+      <li>You can shoot the Lab monster’s arms, legs and tail off. They grow back, and it never dies.</li>
+      <li>Guns, blades and grappling hooks don’t work in Be the Monster, so you have to run.</li>
+      <li>When someone wriggles out of the monster’s grip, its hand works again right away.</li>
+      <li>The computer has a touchscreen: tap it with your finger.</li>
+      <li>Raccoon hands and gloves are smaller.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.2</h2>
+    <ul class="news">
+      <li>Explore the Lab, a horror map deep underground. Read the notes to find out what happened there.</li>
+      <li>Play Be the Monster: one of you is the monster, and everyone else gets a 5 second head start.</li>
+      <li>The monster can pick you up, pull you apart and throw you into walls.</li>
+      <li>Hold out together on Rotten Night, when the dead climb out of the Haunted Manor’s graves.</li>
+      <li>Play Blade Brawl, a fight with nothing but blades and a frying pan.</li>
+      <li>Get 20 new weapons in the city, like a minigun, a flamethrower, a katana and a chainsaw.</li>
+      <li>Pull yourself up any wall with the grappling hook.</li>
+      <li>The phone, the computer and the menus have a whole new look.</li>
+      <li>Try on 17 new cosmetics.</li>
+      <li>The middle of the city is clear, so you can drive through it.</li>
+      <li>Lots of holes and missing walls are fixed, and empty places have more in them.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.1</h2>
+    <ul class="news">
+      <li>Build in the Sandbox, a new map where you’re as small as a toy.</li>
+      <li>Put down up to 5 raccoons and try your weapons on them.</li>
+      <li>Stack crates, walls, ramps and more with the Sandbox app on your phone.</li>
+      <li>The Sandbox replaces Splash Park and Paint Arena.</li>
+      <li>Video call your friends with the Facecall app.</li>
+      <li>Text your friends with the Messages app.</li>
+      <li>Post your photos and videos on TrashTok.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.3.0</h2>
+    <ul class="news">
+      <li>Report players who are mean, cheat or have a bad name, on the computer or with your phone.</li>
+      <li>You can report someone up to half an hour after you met them, even if they left.</li>
+      <li>A content warning shows what’s in the game when you start a new version.</li>
+      <li>Turn blood or fighting off right there, before you play.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.2.9</h2>
+    <ul class="news">
+      <li>Buy food in the city’s stores: burgers, pizza, donuts and more. It heals you.</li>
+      <li>Push the left joystick, point at a snack and let go to use it.</li>
+      <li>A first aid kit heals everything and grows your limbs back.</li>
+      <li>Other stores sell hats, gloves, guitars and things for your home.</li>
+      <li>Your phone sits small on your wrist, and grows when you pick it up.</li>
+      <li>The phone’s screen is easier to tap.</li>
+      <li>The new Maps app shows places, other players and the police.</li>
+      <li>From now on, the game tells you when there’s a newer version. You need it to play online.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.2.8</h2>
+    <ul class="news">
+      <li>Fly a real spaceship to the moon. The first one in is the captain.</li>
+      <li>Stop the ship, open the hatch and go on a spacewalk.</li>
+      <li>Your watch is now a big phone, with a camera you can place anywhere.</li>
+      <li>Check your rap sheet to see how big of a criminal you are.</li>
+      <li>Buy an apartment, a house or a penthouse in the city.</li>
+      <li>Rob the houses on Maple Street. A car in the driveway means someone’s home.</li>
+      <li>Raccoons drive around the city now. You can throw them out and take their car.</li>
+      <li>Call any car from the streets with your phone, even an armored truck.</li>
+      <li>Motorcycles only wheelie when you pull up, and steer better at high speed.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.2.7</h2>
+    <ul class="news">
+      <li>Explore a whole new valley in the mountains, with a bobsled run, a ski jump and a gondola.</li>
+      <li>Ride a snowmobile, or bounce on a sleeping yeti.</li>
+      <li>The city is bigger, with no tunnels between the places.</li>
+      <li>Ride motorcycles: tilt to lean and pull up to wheelie. Pull too far and you’re off.</li>
+      <li>Hold a gun in each paw, even two of the same.</li>
+      <li>Take guns off bodies, and put things at your sides and back more easily.</li>
+      <li>Keep a lockpick at your side and break out of jail.</li>
+      <li>Water guns point where your paw points.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.2.6</h2>
+    <ul class="news">
+      <li>Your watch has a bigger screen that’s easier to read.</li>
+      <li>Go to any map from your watch in Hangout.</li>
+      <li>Spawn the guns you bought from your watch, up to 10 items at once.</li>
+      <li>Drop your guns, throw them or holster them at your sides.</li>
+      <li>Blow things up with dynamite, a bomb or an RPG.</li>
+      <li>Your guns stay on your body when you die, then drop for anyone to take.</li>
+      <li>Grab onto other raccoons by any part, or turn that off in the settings.</li>
+    </ul>
+    <h2 class="more">New in Beta 0.2.5</h2>
+    <ul class="news">
+      <li>Explore six new maps: Haunted Manor, Giant Kitchen, Trash Tower, Skate Park, Jungle Temple and your own den.</li>
+      <li>The forest has new places to find, and animals.</li>
+      <li>Take the Raccoon Express to any map.</li>
+      <li>Find the three golden acorns hidden on every map.</li>
+      <li>Ride a skateboard or outrun a boulder.</li>
+      <li>Fight for the top in King of the Dump.</li>
+      <li>Earn ranks and trophies.</li>
+      <li>Meet wild pets and try on lots of new cosmetics.</li>
+    </ul>
+    <h2 id="earlier-title" class="more">Added in earlier betas</h2>
+    <div class="photos">
+      <figure class="big"><img src="img/chase.webp" width="800" height="560" loading="lazy" alt="A raccoon in a red sports car with two police cars right behind"><figcaption>Outrun the police in much better cars</figcaption></figure>
+      <figure><img src="img/sportscar.webp" width="800" height="560" loading="lazy" alt="Two raccoons in an open red sports car"><figcaption>Pick up your friends</figcaption></figure>
+      <figure><img src="img/pickup.webp" width="800" height="560" loading="lazy" alt="A raccoon riding in the back of a blue pickup truck"><figcaption>Ride in the back of the pickup</figcaption></figure>
+      <figure><img src="img/taxi.webp" width="800" height="560" loading="lazy" alt="A raccoon looking out of the window of a yellow taxi"><figcaption>Spend scraps to call a car with your watch</figcaption></figure>
+      <figure><img src="img/streetcar.webp" width="800" height="560" loading="lazy" alt="A purple car parked at a street corner"><figcaption>Or steal one, if you can handle the police</figcaption></figure>
+      <figure class="big"><img src="img/karts.webp" width="800" height="560" loading="lazy" alt="Raccoons racing go-karts made from old barrels"><figcaption>Race go-karts on the speedway</figcaption></figure>
+      <figure><img src="img/rainbow.webp" width="800" height="560" loading="lazy" alt="Looking down a curving rainbow slide high in the sky"><figcaption>Slide down a rainbow</figcaption></figure>
+      <figure><img src="img/hockey.webp" width="800" height="560" loading="lazy" alt="Two raccoons playing air hockey in an arcade"><figcaption>Play air hockey at the arcade</figcaption></figure>
+      <figure><img src="img/king.webp" width="800" height="560" loading="lazy" alt="A giant green dumpster with teeth and tire arms chasing a raccoon"><figcaption>Wake up the Dumpster King</figcaption></figure>
+      <figure><img src="img/kraken.webp" width="800" height="560" loading="lazy" alt="A purple coaster track winding around a giant octopus in the sea"><figcaption>Ride a coaster around the Kraken</figcaption></figure>
+      <figure><img src="img/windmill.webp" width="800" height="560" loading="lazy" alt="A yellow raccoon at a mini golf hole with a windmill"><figcaption>Putt through the windmill</figcaption></figure>
+      <figure><img src="img/bowling.webp" width="800" height="560" loading="lazy" alt="A red ball rolling down a bowling lane"><figcaption>Go bowling</figcaption></figure>
+      <figure><img src="img/fishing.webp" width="800" height="560" loading="lazy" alt="Two raccoons fishing at a forest pond"><figcaption>Go fishing at the pond</figcaption></figure>
+      <figure><img src="img/fireworks.webp" width="800" height="560" loading="lazy" alt="Heart and ring fireworks in the night sky"><figcaption>Set off your own fireworks</figcaption></figure>
+      <figure><img src="img/friends.webp" width="800" height="560" loading="lazy" alt="A friends list floating above a watch, with a Join button"><figcaption>Find your friends on your watch</figcaption></figure>
+      <figure><img src="img/pets.webp" width="800" height="560" loading="lazy" alt="A small brown puppy with a red collar in a basket"><figcaption>Bring a pet along</figcaption></figure>
+      <figure><img src="img/gallery.webp" width="800" height="560" loading="lazy" alt="Aiming at toy ducks in a shooting gallery"><figcaption>Win at the shooting gallery</figcaption></figure>
+      <figure><img src="img/robbery.webp" width="800" height="560" loading="lazy" alt="A shopkeeper behind the counter saying: Okay okay okay, take it!"><figcaption>Rob the corner store</figcaption></figure>
+      <figure><img src="img/neighbors.webp" width="800" height="560" loading="lazy" alt="A raccoon with a straw hat and a mustache walking down a city sidewalk"><figcaption>Meet the raccoons who live in the city</figcaption></figure>
+      <figure><img src="img/burger.webp" width="800" height="560" loading="lazy" alt="A raccoon in a burger hat waving from behind a counter"><figcaption>Say hi to the shopkeepers</figcaption></figure>
+      <figure><img src="img/pawsup.webp" width="800" height="560" loading="lazy" alt="A raccoon in a straw hat holding both paws up"><figcaption>Or make them put their paws up</figcaption></figure>
+      <figure><img src="img/arrest.webp" width="800" height="560" loading="lazy" alt="Two raccoon police officers putting handcuffs on you"><figcaption>Try not to get arrested</figcaption></figure>
+    </div>
+    <h2 id="board-title" class="more">More things raccoons get up to</h2>
+    <div class="photos">
+      <figure><img src="img/dumpster.webp" width="800" height="560" loading="lazy" alt="A raccoon in a chef hat standing in a trash can by a campfire"><figcaption>Jump on a trash can to find scraps</figcaption></figure>
+      <figure><img src="img/zipline.webp" width="800" height="560" loading="lazy" alt="A raccoon hanging from a zipline at night"><figcaption>Ride the ziplines</figcaption></figure>
+      <figure><img src="img/outfits.webp" width="857" height="600" loading="lazy" alt="A teal raccoon with horns, sunglasses and rainbow gloves"><figcaption>Spend your scraps on outfits</figcaption></figure>
+      <figure><img src="img/highfive.webp" width="800" height="560" loading="lazy" alt="Two raccoons high-fiving with sparks flying"><figcaption>High-five your friends</figcaption></figure>
+      <figure><img src="img/hoops.webp" width="800" height="560" loading="lazy" alt="Two raccoons on a basketball court"><figcaption>Shoot some hoops</figcaption></figure>
+      <figure><img src="img/race.webp" width="800" height="560" loading="lazy" alt="The start of a race called City Sprint"><figcaption>Race for the best time</figcaption></figure>
+      <figure><img src="img/camera.webp" width="800" height="560" loading="lazy" alt="A yellow raccoon holding a camera"><figcaption>Take photos to keep</figcaption></figure>
+      <figure><img src="img/guns.webp" width="800" height="560" loading="lazy" alt="A market stand in the city with four guns on the wall"><figcaption>Buy something loud in the city</figcaption></figure>
+    </div>
   </section>
 
   <section class="games" aria-labelledby="games-title">
-    <div>
-      <h2 id="games-title">Play with up to nine friends</h2>
-      <dl>
-        <div><dt>Be the Monster</dt><dd>One of you is the monster. Everyone else hides.</dd></div>
-        <div><dt>Hide and Stink</dt><dd>Hide while the stinky one counts to 25.</dd></div>
-        <div><dt>Stinky Tag</dt><dd>Tag someone to pass the stink on.</dd></div>
-        <div><dt>Stink Spread</dt><dd>Everyone who gets tagged turns stinky too.</dd></div>
-        <div><dt>Hang out</dt><dd>No rules. It’s still in there, though.</dd></div>
-      </dl>
-    </div>
-    <figure><img src="img/w-computer.webp?v=2" width="1400" height="980" loading="lazy" alt="An old beige computer with a keyboard on a wooden desk"><figcaption>Pick your game, room, name and color on the computer in the break room.</figcaption></figure>
+    <h2 id="games-title">Twelve games to play together</h2>
+    <dl>
+      <div><dt>Stinky Tag</dt><dd>One raccoon is stinky. Tag someone to pass it on.</dd></div>
+      <div><dt>Stink Spread</dt><dd>Everyone who gets tagged turns stinky too. Stay clean the longest.</dd></div>
+      <div><dt>Hot Trash</dt><dd>The trash bag is about to blow. Don’t be the one holding it.</dd></div>
+      <div><dt>Trash Rush</dt><dd>Grab the most trash in three minutes. Golden trash counts for five.</dd></div>
+      <div><dt>Food Fight</dt><dd>Throw rotten tomatoes. The most hits wins.</dd></div>
+      <div><dt>Hide and Stink</dt><dd>Hide while the stinky one counts to 25.</dd></div>
+      <div><dt>Shootout</dt><dd>Every few knockouts you swap to a harder gun. First to eight wins.</dd></div>
+      <div><dt>Prop Hunt</dt><dd>Turn into a piece of junk and stay very still.</dd></div>
+      <div><dt>Slime Flood</dt><dd>Slime is rising over the whole map. Climb, and be the last one dry.</dd></div>
+      <div><dt>King of the Dump</dt><dd>Be the only one in the shining ring to score. Punch everyone else out.</dd></div>
+      <div><dt>Be the Monster</dt><dd>Hide from the monster in the Lab for two and a half minutes. Vote for one monster, two, or Infection.</dd></div>
+      <div><dt>Blade Brawl</dt><dd>Start with a katana. Every win or two, your weapon gets worse.</dd></div>
+    </dl>
+    <p>Or skip the rules and just mess around.</p>
   </section>
 
   <section class="install" id="install" aria-labelledby="install-title">
-    <div class="install-top">
-      <h2 id="install-title">Get in</h2>
-      <div>
-        <a class="button" data-download href="#install">Download for Quest</a>
-        <p class="status" data-status>Checking for the newest version…</p>
-      </div>
+    <div>
+      <h2 id="install-title">Get it on your headset</h2>
+      <p>The game isn’t in the Meta store, so you put it on yourself. You can do it all on your Meta Quest.</p>
+      <a class="button" data-download href="#install">Download for Quest</a>
+      <p class="status" data-status>Checking for the newest version…</p>
     </div>
     <ol>
-      <li><strong>Open this site on your Quest</strong> Use the browser on your headset and go to bradenbarlo.github.io/<wbr>trashraccoons.</li>
-      <li><strong>Download the APK</strong> Press Download for Quest and wait until it’s done.</li>
-      <li><strong>Install it</strong> Open the Files app, go to Downloads, pick TrashRaccoons.apk and install it.</li>
-      <li><strong>Start the game</strong> Find Trash Raccoons in your app library. It may be under Unknown sources.</li>
+      <li><strong>Visit this site on your Meta Quest.</strong> Open the browser on your headset and go to bradenbarlo.github.io/trashraccoons.</li>
+      <li><strong>Download the APK.</strong> Press Download for Quest and wait until it’s done.</li>
+      <li><strong>Install it from the Files app.</strong> Open Files on your headset, go to Downloads, pick TrashRaccoons.apk and install it.</li>
+      <li><strong>Start the game.</strong> Look for Trash Raccoons in your headset’s app library. It may be under Unknown sources.</li>
     </ol>
-    <p>Updating? Install the new one right over the old one. If you have Beta 0.2.4 or older, uninstall it first. Everyone in a room needs the same version.</p>
+    <p class="note">Everyone in a room needs the same version. To update, download the new file and install it the same way. If you have Beta 0.2.4 or older, uninstall it from your headset first.</p>
   </section>
 </main>
 
 <footer>
-  <p>This game has a monster, jump scares, cartoon blood and voice chat. You can turn blood and fighting off on the computer, under Gore.</p>
+  <p>The game has voice chat, guns, cartoon blood and a horror map with jump scares. You can turn blood and fighting off on the computer, under Fights.</p>
   <p>Trash Raccoons is a fan-made game by <a href="https://github.com/bradenbarlo">bradenbarlo</a>. It isn’t connected to Meta.</p>
-  <p class="links"><a href="old.html">See the old game and its maps</a> <a href="https://github.com/bradenbarlo/trashraccoons/releases/latest">Release notes</a> <a href="privacy.html">Privacy policy</a> <span data-count hidden><strong></strong> <span></span></span></p>
+  <p><a href="privacy.html">Privacy policy</a></p>
 </footer>
 <script src="download.js"></script>
 </body>
