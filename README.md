@@ -1,5 +1,3 @@
 # Trash Raccoons
 
-A free VR game for Quest where you are a raccoon.
-
-Website and download: https://bradenbarlo.github.io/trashraccoons/
+The downloads (releases) of Trash Raccoons. The website moved to https://bradenbarlo.github.io/trash-raccoons/ and its files are in bradenbarlo/bradenbarlo.github.io.
